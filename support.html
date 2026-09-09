@@ -1,80 +1,194 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Heat — Support</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trig — Support</title>
+<meta name="description" content="Help and contact for Trig, the iPhone training-plan app from Hoosier Goose Co.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
 <style>
-  :root { --ink: #2a1c14; --paper: #fffaf3; --accent: #c43a26; --muted: #7a6a5d; }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; padding: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-    line-height: 1.6;
+  :root{
+    --bg:#F6F8F2; --surface:#FFFFFF; --surface-2:#EEF1E8;
+    --text:#1A1E22; --muted:#5C656C; --faint:#858E95;
+    --line:#DFE3D9; --accent:#4E6B00; --accent-soft:#C8F031;
+    --shadow:0 1px 2px rgba(26,30,34,.05),0 8px 24px -12px rgba(26,30,34,.12);
   }
-  .wrap { max-width: 640px; margin: 0 auto; padding: 64px 24px 96px; }
-  h1 { font-size: 28px; margin-bottom: 8px; }
-  .tagline { color: var(--muted); font-size: 16px; margin-bottom: 40px; }
-  h2 { font-size: 17px; margin-top: 32px; margin-bottom: 6px; color: var(--accent); }
-  p { margin: 0 0 16px; }
-  a { color: var(--accent); }
-  .contact {
-    background: #fff2e2; border-left: 3px solid var(--accent);
-    padding: 20px; border-radius: 4px; margin-top: 48px;
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --bg:#16191C; --surface:#202429; --surface-2:#262B31;
+      --text:#ECEFE9; --muted:#99A1A8; --faint:#79828A;
+      --line:#2E343A; --accent:#C8F031; --accent-soft:#C8F031;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -12px rgba(0,0,0,.6);
+    }
   }
-  .contact a { font-size: 17px; font-weight: 600; }
-  footer { margin-top: 56px; font-size: 13px; color: var(--muted); }
+  :root[data-theme="dark"]{
+    --bg:#16191C; --surface:#202429; --surface-2:#262B31;
+    --text:#ECEFE9; --muted:#99A1A8; --faint:#79828A;
+    --line:#2E343A; --accent:#C8F031; --accent-soft:#C8F031;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -12px rgba(0,0,0,.6);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+       font-family:"Source Serif 4",Georgia,"Times New Roman",serif;
+       font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased}
+  img{max-width:100%}
+  .wrap{max-width:46rem;margin:0 auto;padding:40px 24px 96px}
+
+  .masthead{display:flex;align-items:center;gap:14px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+  .mark{flex:none}
+  .wordmark{font-family:"Archivo",system-ui,sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em;line-height:1}
+  .byline{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.09em;
+          text-transform:uppercase;color:var(--faint);margin-top:5px}
+
+  h1{font-family:"Archivo",system-ui,sans-serif;font-weight:600;
+     font-size:clamp(30px,5.5vw,42px);letter-spacing:-.025em;line-height:1.1;
+     text-wrap:balance;margin:40px 0 12px}
+  .lede{color:var(--muted);margin:0 0 34px;max-width:60ch}
+
+  .contact{background:var(--surface);border:1px solid var(--line);border-radius:10px;
+           box-shadow:var(--shadow);padding:24px 26px;margin-bottom:46px}
+  .contact h2{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;font-weight:500;
+              letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+  .contact .addr{font-family:"Archivo",system-ui,sans-serif;font-size:21px;font-weight:600;
+                 letter-spacing:-.015em;margin:0 0 10px;word-break:break-word}
+  .contact p{margin:0;color:var(--muted);font-size:16px}
+
+  section{margin-bottom:40px;scroll-margin-top:24px}
+  h2.rule{font-family:"Archivo",system-ui,sans-serif;font-size:19px;font-weight:600;
+          letter-spacing:-.01em;margin:0 0 14px;display:flex;align-items:baseline;gap:11px}
+  h2.rule .num{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;font-weight:400;
+               color:var(--faint);letter-spacing:.04em}
+  h3{font-family:"Archivo",system-ui,sans-serif;font-size:16px;font-weight:600;
+     letter-spacing:-.005em;margin:22px 0 6px}
+  h3:first-of-type{margin-top:0}
+  p{margin:0 0 13px}
+  p:last-child{margin-bottom:0}
+  ul.body{margin:0 0 13px;padding-left:20px}
+  ul.body li{margin-bottom:6px}
+
+  a{color:var(--accent);text-decoration:underline;text-underline-offset:2.5px;text-decoration-thickness:1px}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+  .note{background:var(--surface-2);border-left:2px solid var(--accent-soft);border-radius:0 6px 6px 0;
+        padding:14px 18px;margin:16px 0 0;font-size:16px;color:var(--muted)}
+
+  .steps{list-style:none;counter-reset:s;padding:0;margin:0 0 13px}
+  .steps li{counter-increment:s;position:relative;padding:0 0 8px 30px}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:2px;
+    font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;color:var(--accent);font-weight:500}
+
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);
+         font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;
+         letter-spacing:.04em;color:var(--faint);line-height:1.8}
+  footer a{color:var(--faint)}
 </style>
 </head>
 <body>
+
 <div class="wrap">
-  <h1>Heat — Support</h1>
-  <div class="tagline">Goal pace in, current conditions read, what to run today out.</div>
 
-  <h2>Why does Heat need my location?</h2>
-  <p>
-    To read the temperature and dew point right where you are. That's the whole app — without
-    location, there's no conditions to adjust for.
-  </p>
-
-  <h2>What's the "score"?</h2>
-  <p>
-    Temperature plus dew point, in °F. It's a better predictor of how hard a run will feel than
-    temperature alone — that's why 75° in a dry climate is easy and 75° somewhere humid isn't.
-  </p>
-
-  <h2>What's the difference between "Goal pace" and "Run this pace today"?</h2>
-  <p>
-    Goal pace is the number you set — what you'd run in ideal conditions. "Run this pace today"
-    is what Heat recommends instead, adjusted for the current heat and humidity.
-  </p>
-
-  <h2>Why does Intervals show a smaller adjustment than Easy/Long?</h2>
-  <p>
-    Recovery periods between intervals give your body a chance to cool down, so the pace
-    adjustment for interval workouts is about half of what a continuous run needs.
-  </p>
-
-  <h2>The app says "Couldn't read the weather"</h2>
-  <p>
-    Check your internet connection and that Location access is allowed for Heat (Settings →
-    Privacy &amp; Security → Location Services → Heat). Tap Retry once connected.
-  </p>
-
-  <h2>Does Heat save my past runs?</h2>
-  <p>
-    No. Heat has no run history, no accounts, and no server — it only ever shows today's
-    conditions and today's pace.
-  </p>
-
-  <div class="contact">
-    Still stuck, or found a bug? Email
-    <a href="mailto:Thunderbob34@gmail.com">Thunderbob34@gmail.com</a>
+  <div class="masthead">
+    <svg class="mark" width="40" height="40" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="50" fill="#22262B"/>
+      <path d="M50 24 C 34 38, 34 62, 50 76" fill="none" stroke="#5F686F" stroke-width="5" stroke-linecap="round"/>
+      <path d="M50 24 C 66 38, 66 62, 50 76" fill="none" stroke="#8A929A" stroke-width="5" stroke-linecap="round"/>
+      <path d="M50 30 L 50 70" fill="none" stroke="#C8F031" stroke-width="6" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <div class="wordmark">Trig</div>
+      <div class="byline">Hoosier Goose Co.</div>
+    </div>
   </div>
 
-  <footer>Heat — one screen, one job.</footer>
+  <h1>Support</h1>
+  <p class="lede">Trig is made by one person. Email gets read, and questions about the app usually get an answer within a couple of days.</p>
+
+  <div class="contact">
+    <h2>Get in touch</h2>
+    <p class="addr"><a href="mailto:HoosierGooseCo@gmail.com">HoosierGooseCo@gmail.com</a></p>
+    <p>For bug reports, please include your iPhone model, your iOS version, and what you were doing when it happened. That is usually enough to find it.</p>
+  </div>
+
+  <section>
+    <h2 class="rule"><span class="num">01</span> Getting started</h2>
+    <p>On first launch Trig asks about your race, what you are running now, roughly how fast you are, and which days you can train. Five screens. Nothing asks for a weekly mileage total, because most runners do not carry one in their head.</p>
+    <p>If you let Trig read Apple Health, it fills most of that in from your last eight weeks of runs. Every pre-filled answer stays editable — you know things the data does not, like a move or a layoff.</p>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">02</span> Permissions</h2>
+
+    <h3>Apple Health</h3>
+    <p>Trig asks the first time you use something that needs it, never on launch. Access is read-only, and the app holds no permission to write to Health at all.</p>
+    <ul class="body">
+      <li><strong>To change it:</strong> Settings → Health → Data Access &amp; Devices → Trig</li>
+      <li>If you denied it by accident, iOS will not ask again — you have to turn it back on there.</li>
+    </ul>
+
+    <h3>Calendar</h3>
+    <p>Only used to notice when something clashes with a planned session. Trig never adds, edits, or deletes an event.</p>
+    <ul class="body">
+      <li><strong>To change it:</strong> Settings → Privacy &amp; Security → Calendars → Trig</li>
+    </ul>
+
+    <h3>Location</h3>
+    <p>Used to look up the temperature and dew point where you run. Decline it and Trig still builds and adapts your plan — you lose the heat guidance, not the app.</p>
+    <ul class="body">
+      <li><strong>To change it:</strong> Settings → Privacy &amp; Security → Location Services → Trig</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">03</span> Why does my pace look wrong?</h2>
+    <p>Your training paces come from one thing: the fastest hard effort Trig knows about, either the one you entered or the best qualifying run in your Health history. Everything else is derived from it, so a wrong input there moves every session.</p>
+    <p>If the paces look far off, check that number first — an easy run logged as a hard effort, or a walk recorded as a run, will drag the whole plan slow.</p>
+    <div class="note">Trig predicts from what you have actually done, not from your goal. That is deliberate. A plan built on a time you have not run yet is a plan built on nothing.</div>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">04</span> Changing your race or your goal</h2>
+    <p>Race date, distance, goal, and available days can all be changed after the plan exists. Trig rebuilds the block around what is left of the runway rather than trying to keep the old shape.</p>
+    <p>If the time you want is further away than the training runway allows, Trig will say so once, with the numbers, and let you choose what to do about it. It will not quietly build something else and let you find out on race day.</p>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">05</span> A run did not appear</h2>
+    <p>Trig reads completed runs from Apple Health rather than recording them itself, so a run has to be in Health before Trig can see it.</p>
+    <ol class="steps">
+      <li>Check the run is in the Health app under Browse → Activity → Workouts.</li>
+      <li>Confirm Trig still has Health access (section 02).</li>
+      <li>Open the workout history screen once — that is what triggers a fresh read.</li>
+    </ol>
+    <p>Runs already recorded before you installed Trig are picked up too, going back eight weeks.</p>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">06</span> Your data</h2>
+    <p>Trig has no account and no server. Everything lives in a single file on your iPhone, and deleting the app deletes it. Your Health and Calendar data belong to those apps and are untouched — Trig only ever read them.</p>
+    <p>Full detail is in the <a href="privacy.html">privacy policy</a>.</p>
+    <div class="note">Because nothing is stored anywhere else, there is no backup and no restore. If you are moving to a new iPhone, use an encrypted iPhone backup so the app's file comes across with it.</div>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">07</span> Coming from HeatPace</h2>
+    <p>Trig is the same app, renamed and expanded. The heat model is unchanged — the same maths HeatPace shipped with. Everything else was built around it: the training plan, the coach, calendar-aware rescheduling, race prediction, and readiness.</p>
+    <p>Updating from HeatPace keeps your data. There is nothing to migrate.</p>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">08</span> Reporting a bug or asking for something</h2>
+    <p>Both go to the same address, and both are genuinely welcome. Trig is early, and the useful reports so far have all come from people describing what they expected to happen and what happened instead.</p>
+    <p><a href="mailto:HoosierGooseCo@gmail.com">HoosierGooseCo@gmail.com</a></p>
+  </section>
+
+  <footer>
+    Trig — Hoosier Goose Co.<br>
+    <a href="privacy.html">Privacy policy</a> · <a href="mailto:HoosierGooseCo@gmail.com">HoosierGooseCo@gmail.com</a>
+  </footer>
+
 </div>
+
 </body>
 </html>

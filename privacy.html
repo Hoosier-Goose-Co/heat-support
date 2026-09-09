@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Privacy policy for Trig, the iPhone training-plan app from Hoosier Goose Co.">
+<title>Trig Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+
+<style>
+  img{max-width:100%}
+  :root {
+    --bg: #F6F8F2;
+    --surface: #FFFFFF;
+    --surface-2: #EEF1E8;
+    --text: #1A1E22;
+    --muted: #5C656C;
+    --faint: #858E95;
+    --line: #DFE3D9;
+    --accent: #4E6B00;
+    --accent-soft: #C8F031;
+    --shadow: 0 1px 2px rgba(26,30,34,.05), 0 8px 24px -12px rgba(26,30,34,.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #16191C;
+      --surface: #202429;
+      --surface-2: #262B31;
+      --text: #ECEFE9;
+      --muted: #99A1A8;
+      --faint: #79828A;
+      --line: #2E343A;
+      --accent: #C8F031;
+      --accent-soft: #C8F031;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px -12px rgba(0,0,0,.6);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #16191C;
+    --surface: #202429;
+    --surface-2: #262B31;
+    --text: #ECEFE9;
+    --muted: #99A1A8;
+    --faint: #79828A;
+    --line: #2E343A;
+    --accent: #C8F031;
+    --accent-soft: #C8F031;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px -12px rgba(0,0,0,.6);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 40px 24px 96px;
+  }
+
+  /* ---- masthead ---- */
+  .masthead {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--line);
+  }
+  .mark { flex: none; }
+  .wordmark {
+    font-family: "Archivo", system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: -.02em;
+    line-height: 1;
+  }
+  .byline {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 11px;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--faint);
+    margin-top: 5px;
+  }
+
+  h1 {
+    font-family: "Archivo", system-ui, sans-serif;
+    font-weight: 600;
+    font-size: clamp(30px, 5.5vw, 42px);
+    letter-spacing: -.025em;
+    line-height: 1.1;
+    text-wrap: balance;
+    margin: 40px 0 10px;
+  }
+  .dateline {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 12px;
+    letter-spacing: .06em;
+    color: var(--faint);
+    margin: 0 0 34px;
+  }
+
+  /* ---- the short version ---- */
+  .summary {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    padding: 26px 26px 22px;
+    margin-bottom: 44px;
+  }
+  .summary h2 {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 16px;
+  }
+  .summary ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 11px; }
+  .summary li {
+    display: grid;
+    grid-template-columns: 15px 1fr;
+    gap: 12px;
+    align-items: start;
+    font-size: 16.5px;
+  }
+  .summary li svg { margin-top: 7px; }
+  .summary strong { font-weight: 600; }
+
+  /* ---- sections ---- */
+  section { margin-bottom: 38px; scroll-margin-top: 24px; }
+  h2.rule {
+    font-family: "Archivo", system-ui, sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: -.01em;
+    margin: 0 0 12px;
+    display: flex;
+    align-items: baseline;
+    gap: 11px;
+  }
+  h2.rule .num {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--faint);
+    letter-spacing: .04em;
+  }
+  p { margin: 0 0 14px; }
+  p:last-child { margin-bottom: 0; }
+  ul.body { margin: 0 0 14px; padding-left: 20px; }
+  ul.body li { margin-bottom: 7px; }
+
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 2.5px; text-decoration-thickness: 1px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  .note {
+    background: var(--surface-2);
+    border-left: 2px solid var(--accent-soft);
+    border-radius: 0 6px 6px 0;
+    padding: 14px 18px;
+    margin: 18px 0 0;
+    font-size: 16px;
+    color: var(--muted);
+  }
+
+  /* ---- data table ---- */
+  .tablewrap { overflow-x: auto; margin: 0 0 6px; }
+  table { border-collapse: collapse; width: 100%; min-width: 480px; font-size: 15.5px; }
+  th, td { text-align: left; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--faint);
+    padding-bottom: 9px;
+  }
+  td:first-child { font-weight: 600; padding-right: 22px; white-space: nowrap; }
+  tbody tr:last-child td { border-bottom: 0; }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 11.5px;
+    letter-spacing: .04em;
+    color: var(--faint);
+    line-height: 1.7;
+  }
+</style>
+
+</head>
+<body>
+
+<div class="wrap">
+
+  <div class="masthead">
+    <svg class="mark" width="40" height="40" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="50" fill="#22262B"/>
+      <path d="M50 24 C 34 38, 34 62, 50 76" fill="none" stroke="#5F686F" stroke-width="5" stroke-linecap="round"/>
+      <path d="M50 24 C 66 38, 66 62, 50 76" fill="none" stroke="#8A929A" stroke-width="5" stroke-linecap="round"/>
+      <path d="M50 30 L 50 70" fill="none" stroke="#C8F031" stroke-width="6" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <div class="wordmark">Trig</div>
+      <div class="byline">Hoosier Goose Co.</div>
+    </div>
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="dateline">Effective 9 September 2026 &nbsp;·&nbsp; Version 1.0</p>
+
+  <div class="summary">
+    <h2>The short version</h2>
+    <ul>
+      <li>
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="#C8F031" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Trig has <strong>no account and no server.</strong> There is nowhere for your data to be sent.</span>
+      </li>
+      <li>
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="#C8F031" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Everything you enter, and everything Trig reads from Apple Health, <strong>stays on your iPhone.</strong></span>
+      </li>
+      <li>
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="#C8F031" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>The only thing that leaves your phone is your <strong>approximate location</strong>, sent to Apple's weather service to fetch a forecast.</span>
+      </li>
+      <li>
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="#C8F031" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>No analytics, no advertising, no trackers, <strong>no third-party code of any kind.</strong></span>
+      </li>
+      <li>
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="#C8F031" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Nothing is ever sold, shared, or used to build a profile of you.</span>
+      </li>
+    </ul>
+  </div>
+
+  <section>
+    <h2 class="rule"><span class="num">01</span> Who we are</h2>
+    <p>Trig — listed on the App Store as <em>Trig Point</em> — is an iPhone training-plan app published by Hoosier Goose Co. This policy explains what the app does with information on your device. It applies to Trig and to nothing else.</p>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">02</span> What Trig stores, and where</h2>
+    <p>Trig keeps everything in a single file inside the app's own storage on your iPhone, protected by iOS. There is no Trig account, no login, no cloud sync, and no server we operate. We cannot see your data, because it never reaches us.</p>
+
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th>Information</th><th>Why Trig has it</th><th>Where it goes</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>What you type</td>
+            <td>Your race, goal, availability, and how sessions felt — this is what the plan is built from.</td>
+            <td>Stays on your iPhone.</td>
+          </tr>
+          <tr>
+            <td>Apple Health</td>
+            <td>Past runs and their heart rate and calories; sleep, resting heart rate, heart rate variability, and steps; height, weight, biological sex, and date of birth.</td>
+            <td>Stays on your iPhone.</td>
+          </tr>
+          <tr>
+            <td>Calendar</td>
+            <td>To notice when something clashes with a planned session and suggest moving it.</td>
+            <td>Stays on your iPhone.</td>
+          </tr>
+          <tr>
+            <td>Location</td>
+            <td>To look up the temperature and dew point where you run.</td>
+            <td>Sent to Apple's weather service. See section 4.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">03</span> Apple Health and Calendar</h2>
+    <p>Trig asks for these separately, and only when you first use a feature that needs them. You can decline, or turn either off later in the iOS Settings app, and Trig will keep working — it will simply ask you for the things it can no longer read.</p>
+    <ul class="body">
+      <li><strong>Health access is read-only.</strong> Trig never writes anything to Apple Health, and holds no permission to do so.</li>
+      <li><strong>Calendar access is read-only.</strong> Trig never adds, edits, or deletes an event.</li>
+      <li>Health and Calendar information is never transmitted anywhere, and is never used for advertising or analytics. Apple's rules forbid it, and so does the app's design: there is no network path for it to travel down.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">04</span> Location and weather</h2>
+    <p>Heat changes what a session should cost you, so Trig reads the temperature and dew point where you are. To do that it passes your approximate location to <strong>Apple WeatherKit</strong>, Apple's own weather service.</p>
+    <p>This is the only information that leaves your iPhone. Trig does not store your location, does not attach it to you or to anything else in the app, and does not use it to track you. Apple's handling of that request is governed by Apple's privacy policy, not ours.</p>
+    <div class="note">If you decline location access, Trig still builds and adapts your plan. You lose the heat guidance, not the app.</div>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">05</span> What Trig does not do</h2>
+    <ul class="body">
+      <li>No analytics or crash-reporting services.</li>
+      <li>No advertising, and no advertising identifiers.</li>
+      <li>No tracking, and no sharing of anything with data brokers.</li>
+      <li>No third-party SDKs. Trig is built on Apple's frameworks alone.</li>
+      <li>No sale of personal information, under any definition, ever.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">06</span> Deleting your data</h2>
+    <p>Delete the Trig app and everything it held goes with it. Because nothing was ever copied off your device, there is no second copy anywhere to request, export, or erase.</p>
+    <p>Your Apple Health and Calendar data belong to those apps and are unaffected — Trig only ever read them.</p>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">07</span> Your rights</h2>
+    <p>Privacy laws including the GDPR and the CCPA give you rights to access, correct, export, and delete personal information a company holds about you. Hoosier Goose Co. holds none. Your information is on your own device, in your own hands, and deleting the app exercises all of those rights at once.</p>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">08</span> Children</h2>
+    <p>Trig is not directed at children under 13, and we do not knowingly collect information from them. Since Trig collects nothing to begin with, there is nothing held about a child of any age.</p>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">09</span> Changes to this policy</h2>
+    <p>If Trig ever changes what it does with your information, this page changes first, and the effective date at the top moves with it. A change that would send your data somewhere new would be described here plainly, before it shipped.</p>
+  </section>
+
+  <section>
+    <h2 class="rule"><span class="num">10</span> Contact</h2>
+    <p>Questions about this policy, or about the app: <a href="mailto:HoosierGooseCo@gmail.com">HoosierGooseCo@gmail.com</a></p>
+  </section>
+
+  <footer>
+    Trig — Hoosier Goose Co.<br>
+    Privacy policy v1.0 · effective 9 September 2026<br>
+    <a href="support.html" style="color:var(--faint)">Support</a> · <a href="mailto:HoosierGooseCo@gmail.com" style="color:var(--faint)">HoosierGooseCo@gmail.com</a>
+  </footer>
+
+</div>
+
+
+</body>
+</html>
